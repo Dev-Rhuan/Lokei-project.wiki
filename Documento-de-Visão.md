@@ -4,7 +4,7 @@ Este documento tem como objetivo apresentar uma visão geral do sistema a ser de
 
 A **Lokei** é um projeto de construção de um novo software do tipo *marketplace*. Trata-se de um sistema multicliente, sem vínculo com cliente externo específico, desenvolvido para atender a um problema real identificado no cotidiano. Atualmente, o projeto não possui fins lucrativos.
 
-A motivação surgiu da necessidade recorrente de utilizar ferramentas para atividades momentâneas — como uma furadeira para fixar um quadro — situações nas quais a compra do equipamento não é financeiramente viável. Ao mesmo tempo, muitas pessoas possuem ferramentas paradas que poderiam gerar renda extra.
+A motivação surgiu da necessidade recorrente de utilizar ferramentas para atividades momentâneas como uma furadeira para fixar um quadro e situações nas quais a compra do equipamento não é financeiramente a melhor opção. Ao mesmo tempo, muitas pessoas possuem ferramentas paradas que poderiam gerar uma renda extra.
 
 A Lokei tem como propósito conectar essas duas partes de forma simples, acessível e confiável.
 
@@ -19,11 +19,9 @@ O modelo tradicional de acesso a ferramentas é baseado na posse definitiva e in
 - Contratar um profissional (custo ainda maior);
 - Alugar em lojas físicas (nem sempre próximas).
 
-Ferramentas frequentemente se tornam caras demais considerando o curto período de uso, resultando em ociosidade após a utilização.
+Ferramentas se tornam caras de mais considerando o período de uso, resultando no desuso após a utilização.
 
-### Pesquisa Realizada
-
-Foi realizada uma pesquisa com 18 participantes:
+A população urbana é o principal mercado-alvo desse sistema pois ele depende do acesso a internet e nessas regiões é onde é realizada a maior parte de pequenas manutenções domesticas. Para relevar a importância desse problema foi realizado uma pesquisa com 20 participantes:
 
 - **78%** precisaram de uma ferramenta que não possuíam nos últimos 12 meses;
 - Ferramentas mais citadas:
@@ -69,8 +67,6 @@ Esses dados reforçam a viabilidade da solução proposta.
 | **Afeta** | Pessoas que precisam de ferramentas temporariamente e proprietários com equipamentos ociosos |
 | **Impacto** | Gasto desnecessário e desperdício de recursos |
 | **Solução ideal deveria** | Conectar usuários com segurança, logística facilitada e garantia patrimonial |
-
----
 
 ### 3.2 Declaração da Visão do Software
 
